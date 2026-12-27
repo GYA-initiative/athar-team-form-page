@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>كن جزءًا من أثر | استمارة الانضمام لفريق ATHAR</title>
-<meta name="description" content="استمارة الانضمام إلى فريق أثر — اختار مجالك وجاوب على أسئلته، وطلبك يروح لفريق الإدارة.">
+<title>استمارة التقديم للانضمام إلى فريق ATHAR | أثَر</title>
+<meta name="description" content="استمارة التقديم للانضمام إلى فريق أثَر — منصة تعليمية تصنع الفرص وتُلهم الأثر.">
 <meta name="theme-color" content="#3f2a47">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="icon" type="image/png" sizes="64x64" href="favicon.png">
@@ -17,21 +17,30 @@
 <body>
 
 <div class="top">
-  <a class="br" href="https://learn-with-athar.vercel.app"><img src="logo-base.png" alt="أثر" width="34" height="36"><span>أثر</span></a>
+  <a class="br" href="https://learn-with-athar.vercel.app"><img src="logo-base.png" alt="أثر" width="34" height="36"><span>أثَر</span></a>
   <a class="bk" href="https://learn-with-athar.vercel.app">الرئيسية</a>
 </div>
 
 <div class="w">
-  <div class="k">انضم لينا</div>
-  <h1>كن جزءًا من أثر</h1>
-  <p class="s">اختار المجال اللي تحب تنضم ليه، وجاوب على أسئلته — طلبك هيوصل لفريق الإدارة.</p>
+  <div class="k">JOIN OUR TEAM</div>
+  <h1>كن جزءًا من الأثر</h1>
+  <h2 class="sub-h">استمارة التقديم للانضمام إلى فريق أثَر</h2>
+  <p class="s">منصة تعليمية تصنع الفرص وتُلهم الأثر.</p>
+
+  <section class="intro">
+    <p>في ATHAR نؤمن أن وراء كل فرصة أثرًا، وأن بناء شيء يستحق يبدأ بأشخاص يؤمنون به.</p>
+    <p>نسعى إلى تكوين فريق يشاركنا الرؤية، ويجمع بين الشغف والمهارة وروح المسؤولية؛ للمساهمة في تطوير المنصة وتوسيع أثرها.</p>
+    <p>إذا كنت ترى أن لديك ما تضيفه، فنحن نرحب بتعرّفنا عليك من خلال هذه الاستمارة.</p>
+    <p class="intro-end">ابدأ رحلتك معنا، وكن جزءًا من أثرنا القادم.</p>
+  </section>
 
   <section class="card" id="formCard">
     <ol class="steps" id="steps" aria-label="خطوات الاستمارة">
       <li class="step is-on" data-step="1"><span class="dot">1</span><span class="lbl">المعلومات الشخصية</span></li>
-      <li class="step" data-step="2"><span class="dot">2</span><span class="lbl">معلومات عنك</span></li>
-      <li class="step" data-step="3"><span class="dot">3</span><span class="lbl">معلومات عن المجال</span></li>
-      <li class="step" data-step="4"><span class="dot">4</span><span class="lbl">مراجعة وإرسال</span></li>
+      <li class="step" data-step="2"><span class="dot">2</span><span class="lbl">اختيار التيم</span></li>
+      <li class="step" data-step="3"><span class="dot">3</span><span class="lbl">الأسئلة المشتركة</span></li>
+      <li class="step" data-step="4"><span class="dot">4</span><span class="lbl">أسئلة التيم</span></li>
+      <li class="step" data-step="5"><span class="dot">5</span><span class="lbl">مراجعة وإرسال</span></li>
       <li class="bar-track" aria-hidden="true"><span class="bar-fill" id="barFill"></span></li>
     </ol>
 
@@ -47,9 +56,9 @@
         <p class="ph">البيانات الأساسية عشان نقدر نتواصل معاك ونراجع طلبك.</p>
 
         <div class="grid">
-          <div class="field">
+          <div class="field wide">
             <label for="name">الاسم بالكامل <b>*</b></label>
-            <input id="name" name="name" type="text" inputmode="text" autocomplete="name" placeholder="اكتب اسمك الثلاثي" maxlength="80" required>
+            <input id="name" name="name" type="text" inputmode="text" autocomplete="name" placeholder="اكتب اسمك بالكامل" maxlength="80" required>
             <small class="err" data-err="name"></small>
           </div>
 
@@ -67,22 +76,10 @@
 
           <div class="field">
             <label for="age">السن <b>*</b></label>
-            <input id="age" name="age" type="number" inputmode="numeric" min="10" max="100" step="1" placeholder="مثال: 19" required>
+            <input id="age" name="age" type="number" inputmode="numeric" min="10" max="100" step="1" placeholder="السن" required>
             <small class="err" data-err="age"></small>
           </div>
-
-          <div class="field wide">
-            <label for="location">الدولة والمدينة <b>*</b></label>
-            <input id="location" name="location" type="text" autocomplete="address-level2" placeholder="مثال: مصر — المنصورة" maxlength="120" required>
-            <small class="err" data-err="location"></small>
-          </div>
         </div>
-
-        <fieldset class="field dept-field">
-          <legend>ما المجال الذي ترغب في الانضمام إليه؟ <b>*</b></legend>
-          <div class="depts" id="depts" role="radiogroup" aria-label="المجال"></div>
-          <small class="err" data-err="department"></small>
-        </fieldset>
 
         <div class="nav">
           <span></span>
@@ -91,9 +88,10 @@
       </section>
 
       <section class="pane" data-pane="2" aria-labelledby="p2h">
-        <h2 id="p2h">معلومات عنك</h2>
-        <p class="ph">جاوب بصراحة وبتفصيل، الإجابات دي بتساعدنا نتعرف عليك أكتر.</p>
-        <div id="aboutQs" class="qs"></div>
+        <h2 id="p2h">اختيار مجال العمل</h2>
+        <p class="ph">اختر التيم الذي ترغب في الانضمام إليه، والأسئلة المتخصصة هتظهر حسب اختيارك.</p>
+        <div class="depts" id="depts" role="radiogroup" aria-label="التيم"></div>
+        <small class="err" data-err="department"></small>
         <div class="nav">
           <button type="button" class="btn ghost" data-prev="1">السابق</button>
           <button type="button" class="btn primary" data-next="3">التالي</button>
@@ -101,17 +99,27 @@
       </section>
 
       <section class="pane" data-pane="3" aria-labelledby="p3h">
-        <h2 id="p3h">معلومات عن المجال</h2>
-        <p class="ph" id="deptHint">الأسئلة دي خاصة بالمجال اللي اخترته.</p>
-        <div id="fieldQs" class="qs"></div>
+        <h2 id="p3h">الأسئلة المشتركة</h2>
+        <p class="ph">أسئلة بتتطرح على كل المتقدمين، وإجاباتها مكتوبة.</p>
+        <div id="aboutQs" class="qs"></div>
         <div class="nav">
           <button type="button" class="btn ghost" data-prev="2">السابق</button>
-          <button type="button" class="btn primary" data-next="4">مراجعة الطلب</button>
+          <button type="button" class="btn primary" data-next="4">التالي</button>
         </div>
       </section>
 
       <section class="pane" data-pane="4" aria-labelledby="p4h">
-        <h2 id="p4h">مراجعة وإرسال</h2>
+        <h2 id="p4h">أسئلة التيم</h2>
+        <p class="ph" id="deptHint">الأسئلة دي خاصة بالتيم اللي اخترته.</p>
+        <div id="fieldQs" class="qs"></div>
+        <div class="nav">
+          <button type="button" class="btn ghost" data-prev="3">السابق</button>
+          <button type="button" class="btn primary" data-next="5">مراجعة الطلب</button>
+        </div>
+      </section>
+
+      <section class="pane" data-pane="5" aria-labelledby="p5h">
+        <h2 id="p5h">مراجعة وإرسال</h2>
         <p class="ph">راجع بياناتك قبل الإرسال، وتقدر تعدل أي خطوة.</p>
         <div id="review" class="review"></div>
 
@@ -128,7 +136,7 @@
         <small class="err" data-err="agree"></small>
 
         <div class="nav">
-          <button type="button" class="btn ghost" data-prev="3">السابق</button>
+          <button type="button" class="btn ghost" data-prev="4">السابق</button>
           <button type="submit" class="btn primary" id="sendBtn">إرسال الطلب</button>
         </div>
         <p class="send-note" id="sendNote" role="status"></p>
@@ -142,13 +150,15 @@
     <div class="tick" aria-hidden="true">
       <svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="24"/><path d="M15 27.5l7.5 7.5L37 19"/></svg>
     </div>
-    <h2>تم إرسال طلبك بنجاح</h2>
-    <p>شكرًا لاهتمامك بالانضمام إلى فريق أثر. طلبك وصلنا وهيراجعه فريق الإدارة، ولو تم قبولك هنتواصل معاك على رقم الهاتف اللي كتبته.</p>
+    <h2>شكرًا لاهتمامك بالانضمام إلى ATHAR</h2>
+    <p>نقدّر وقتك واهتمامك، وسنراجع جميع الطلبات بعناية لاختيار الأشخاص الأنسب لاحتياجات الفريق وأهدافه.</p>
+    <p>نتمنى لك التوفيق، ونتطلع إلى أن تكون جزءًا من أثرنا القادم.</p>
     <p class="done-sub" id="doneSub"></p>
+    <p class="done-brand">ATHAR | اصنع أثرًا يُبقى.</p>
     <a class="btn ghost" href="https://learn-with-athar.vercel.app">الرجوع إلى منصة أثر</a>
   </section>
 
-  <p class="foot-note">أثر — منصة تعليمية تصنع الفرص وتُلهم الأثر</p>
+  <p class="foot-note">ATHAR | منصة تعليمية تصنع الفرص وتُلهم الأثر.</p>
 </div>
 
 <script src="app.js"></script>
